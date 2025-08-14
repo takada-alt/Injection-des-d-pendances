@@ -1,4 +1,4 @@
-package net.elmabrouk.metier;
+package net.dependencyInjection.metier;
 
 public interface IMetier {
     double calculate();

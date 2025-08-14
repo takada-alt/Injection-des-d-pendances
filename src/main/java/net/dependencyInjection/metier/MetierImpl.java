@@ -1,7 +1,6 @@
-package net.elmabrouk.metier;
+package net.dependencyInjection.metier;
 
-import net.elmabrouk.dao.IDao;
-import org.springframework.beans.factory.annotation.Autowired;
+import net.dependencyInjection.dao.IDao;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 

@@ -1,4 +1,4 @@
-package net.elmabrouk.dao;
+package net.dependencyInjection.dao;
 
 import org.springframework.stereotype.Component;
 

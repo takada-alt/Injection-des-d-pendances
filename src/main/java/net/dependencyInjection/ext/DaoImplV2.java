@@ -1,6 +1,6 @@
-package net.elmabrouk.ext;
+package net.dependencyInjection.ext;
 
-import net.elmabrouk.dao.IDao;
+import net.dependencyInjection.dao.IDao;
 import org.springframework.stereotype.Component;
 
 @Component("d2")

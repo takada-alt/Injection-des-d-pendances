@@ -1,7 +1,7 @@
-package net.elmabrouk.pres;
+package net.dependencyInjection.pres;
 
-import net.elmabrouk.dao.IDao;
-import net.elmabrouk.metier.IMetier;
+import net.dependencyInjection.dao.IDao;
+import net.dependencyInjection.metier.IMetier;
 
 import java.io.File;
 import java.lang.reflect.Method;

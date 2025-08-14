@@ -1,2 +1,2 @@
-net.elmabrouk.ext.DaoImplV2
-net.elmabrouk.metier.MetierImpl
+net.dependencyInjection.ext.DaoImplV2
+net.dependencyInjection.metier.MetierImpl

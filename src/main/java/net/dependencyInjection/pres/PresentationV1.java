@@ -1,12 +1,12 @@
-package net.elmabrouk.pres;
+package net.dependencyInjection.pres;
 
-import net.elmabrouk.ext.DaoImplV2;
-import net.elmabrouk.metier.MetierImpl;
+import net.dependencyInjection.ext.DaoImplV2;
+import net.dependencyInjection.metier.MetierImpl;
 
 public class PresentationV1 {
 
     /*
-    Injection des dépendances par instantiation statique
+    Injection des dépendences par instantiation statique
      */
     public static void main(String[] args) {
         DaoImplV2 d = new DaoImplV2();

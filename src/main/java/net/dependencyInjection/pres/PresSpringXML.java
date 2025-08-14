@@ -1,6 +1,6 @@
-package net.elmabrouk.pres;
+package net.dependencyInjection.pres;
 
-import net.elmabrouk.metier.IMetier;
+import net.dependencyInjection.metier.IMetier;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
